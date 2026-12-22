@@ -1,0 +1,13 @@
+# ローカルに置いた JDK / Android SDK（巨大なので公開しない）
+/tools/
+
+# ビルド中間生成物
+/build/
+
+# 署名鍵は公開しない
+*.keystore
+
+.DS_Store
+
+# apksigner の副生成物
+*.idsig

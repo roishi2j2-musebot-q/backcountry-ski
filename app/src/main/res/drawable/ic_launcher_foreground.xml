@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 山 -->
+    <path
+        android:fillColor="#EAF6FF"
+        android:pathData="M6,92 L42,34 L58,58 L70,42 L102,92 Z" />
+    <path
+        android:fillColor="#B9D9F2"
+        android:pathData="M42,34 L58,58 L48,58 L40,46 Z" />
+    <!-- 滑走ライン -->
+    <path
+        android:strokeColor="#FF7A45"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M24,84 C40,70 34,62 50,54 C64,47 62,40 76,34" />
+    <!-- スキーヤー -->
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M76,26 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:strokeColor="#12314F"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M74,31 L68,40 M68,40 L76,44 M68,40 L62,47" />
+</vector>
