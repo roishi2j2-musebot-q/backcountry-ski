@@ -11,3 +11,6 @@
 
 # apksigner の副生成物
 *.idsig
+
+# 招待QRコード画像（配布リンクを含むためリポジトリには入れない）
+/deploygate-qr*.png
