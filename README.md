@@ -33,7 +33,7 @@
 ## インストール
 
 スマホからは DeployGate の配布リンクが簡単です（アカウント不要）。
-<!-- DEPLOYGATE_LINK -->
+**[dply.me/cmbft2](https://dply.me/cmbft2)**
 
 または [Releases](https://github.com/roishi2j2-musebot-q/backcountry-ski/releases) から
 `bc.apk` をダウンロードして、Android 端末でタップするだけ。
